@@ -1,0 +1,25 @@
+{
+    "name": "chromium-browser",
+    "version": "1.0.0",
+    "description": "A modern browser built with Chromium and Puppeteer",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "dev": "electron . --dev"
+    },
+    "keywords": [
+        "browser",
+        "chromium",
+        "puppeteer",
+        "electron"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "electron": "^27.0.0",
+        "puppeteer-core": "^21.5.0"
+    },
+    "devDependencies": {
+        "electron-builder": "^24.6.4"
+    }
+}
